@@ -10,7 +10,6 @@ zstyle ':completion:*' menu select
 alias ls='ls --color=auto'
 alias ll='ls -l'
 alias la='ls -A'
-alias grep='grep --color=auto'
 alias copyc='xclip -selection clipboard'
 
 # ─── Prompt stile Kali ──────────────────────────────────────────
@@ -52,8 +51,8 @@ _prompt_symbol() {
 # Assembla il prompt prima di ogni comando
 _build_prompt() {
   vcs_info
-  PROMPT="%F{$C_FRAME}┌──$(_prompt_user)$(_prompt_path)$(_prompt_branch)"$'\n'
-  PROMPT+="%F{$C_FRAME}└─$(_prompt_symbol)"
+  PROMPT="%F{$C_FRAME}╭──$(_prompt_user)$(_prompt_path)$(_prompt_branch)"$'\n'
+  PROMPT+="%F{$C_FRAME}╰─$(_prompt_symbol)"
 }
 
 add-zsh-hook precmd _build_prompt

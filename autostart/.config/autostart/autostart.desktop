@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=xcape
+Comment=Super da solo apre il Whisker Menu
+Exec=xcape -e "Super_L=Super_L|Control_L|Alt_L|Shift_L|Return"
+X-GNOME-Autostart-enabled=true
+
