@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=xcape
+Comment=Win da solo apre il menu (Ctrl+Esc)
+Exec=xcape -e "Super_L=Control_L|Escape"
+NoDisplay=true
