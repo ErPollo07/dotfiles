@@ -2,4 +2,4 @@
 Command=/bin/zsh
 Name=ZSH
 Parent=FALLBACK/
-TerminalColumns=200
+TerminalColumns=110
