@@ -18,6 +18,8 @@ vim.keymap.set("v", "k", "j", opts)
 vim.keymap.set("v", "l", "k", opts)
 vim.keymap.set("v", ";", "l", opts)
 
+vim.keymap.set("i", "<C-k>", "<esc>", opts)
+
 -- Navigation throught nvim panes
 vim.keymap.set("n", "<leader>j", "<C-w>j", opts)
 vim.keymap.set("n", "<leader>k", "<C-w>k", opts)
