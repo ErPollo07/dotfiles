@@ -1,5 +1,10 @@
 " GENERAL -------------------------------- {{{
 
+set foldmethod=marker
+
+set termguicolors
+colorscheme catppuccin_mocha
+
 " Enable the detection of the file type
 filetype on
 
@@ -41,6 +46,6 @@ nnoremap k j
 nnoremap l k
 nnoremap ; l
 
-inoremap jj <esc>
+inoremap <leader>j <esc>
 
 " }}}
