@@ -39,7 +39,9 @@ app_path="$APPS_DIR/$file_name"
 if [[ "$(realpath "$src")" != "$(realpath -m "$app_path")" ]]; then
     mv "$src" "$app_path"
 fi
+
 chmod +x "$app_path"
+
 echo "AppImage moved to $app_path"
 
 # ---------- Extract in a temporary folder (deleted on exit) -----------------
@@ -114,3 +116,4 @@ command -v update-desktop-database > /dev/null && update-desktop-database "$DESK
 command -v kbuildsycoca6 > /dev/null && kbuildsycoca6 > /dev/null 2>&1 || true
 
 echo "Done! Menu entry created: $desktop_file"
+
