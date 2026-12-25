@@ -10,7 +10,7 @@ zstyle ':completion:*' menu select
 alias ls='ls --color=auto'
 alias ll='ls -l'
 alias la='ls -A'
-alias copyc='xclip -selection clipboard'
+alias toclip='xclip -selection clipboard'
 
 # ─── Prompt stile Kali ──────────────────────────────────────────
 
